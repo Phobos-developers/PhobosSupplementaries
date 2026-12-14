@@ -23,6 +23,7 @@ s/^ReflectDamage\.AffectsHouses=/ReflectDamage\.AffectsHouse=/I
 s/^RevengeWeapon\.AffectsHouses=/RevengeWeapon\.AffectsHouse=/I
 s/^AutoFire=/AutoTargetOwnPosition=/I
 s/^AutoFire\.TargetSelf=/AutoTargetOwnPosition\.Self=/I
+s/^BunkerROFMultMultiplier=/BunkerROFMultiplier=/I
 s/^DetonateOnAllMapObjects\.AffectHouses=/DetonateOnAllMapObjects\.AffectsHouse=/I
 s/^DetonateOnAllMapObjects\.AffectTargets=/DetonateOnAllMapObjects\.AffectsTarget=/I
 s/^Crit\.AffectBelowPercent=/Crit\.AffectsBelowPercent=/I
